@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="10" fill="#0B0D10"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="7.5" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+  <text
+    x="32"
+    y="41.5"
+    text-anchor="middle"
+    fill="#E9EBEE"
+    font-family="'Space Grotesk', system-ui, -apple-system, sans-serif"
+    font-size="27"
+    font-weight="600"
+    letter-spacing="-0.04em"
+  >FR</text>
+  <circle cx="51" cy="13" r="3.2" fill="#FF7A45"/>
+</svg>

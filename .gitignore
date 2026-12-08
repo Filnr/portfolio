@@ -1,0 +1,24 @@
+# Dependências e build
+node_modules/
+dist/
+.vite/
+.vercel/
+
+# Pasta local de rascunhos/originais (apenas os 3 PDFs finais em public/cv/ sobem no repo)
+/cv/
+
+# Variáveis de ambiente e locais
+.env
+.env.*
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

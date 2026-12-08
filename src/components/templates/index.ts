@@ -1,0 +1,1 @@
+export { MainPortfolioTemplate } from './MainPortfolioTemplate';
